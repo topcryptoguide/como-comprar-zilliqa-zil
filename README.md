@@ -1,1 +1,3 @@
-# como-comprar-zilliqa-zil
+[**Cómo comprar Zilliqa (ZIL)**](https://topcryptoguide.com/como-comprar-zilliqa-zil/)
+
+Este artículo explica **cómo comprar Zilliqa (ZIL)**, la criptomoneda nativa de la blockchain Zilliqa, diseñada para ofrecer **alta escalabilidad y rendimiento** mediante un mecanismo de fragmentación (sharding). Para adquirir ZIL normalmente debes **crear una cuenta en un exchange confiable donde esté listado** (como Binance, KuCoin o Gate.io), **verificar tu identidad** si corresponde y **depositar fondos** mediante transferencia bancaria, tarjeta o stablecoins como USDT antes de ejecutar la compra en el mercado spot. Algunos exchanges también permiten **comprar ZIL con tarjeta de crédito/débito** u otros métodos según disponibilidad. Tras la compra, se recomienda **mover tus tokens a un wallet seguro** donde controles tus claves privadas para proteger tus activos digitales.
